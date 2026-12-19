@@ -2,19 +2,17 @@
 
 エミー・ネーター（Emmy Noether, 1882–1935）の数学著作集の日本語訳です。論文1–43、M. Deuring が筆録した1929/30年冬学期の講義「超複素量の代数」、H. Kapferer の論文と E. Noether との共著による補遺、文献目録、ならびに短報・書評・Noether が関与した書籍の一覧を収録します。不変式、イデアル、体、代数および表現論を扱います。PDF と編集可能な LaTeX で提供します。
 
-[**基礎本文の PDF を読む（422頁）**](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf) · [校訂本文の PDF（427頁）](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf) · [2026年10月27日版のすべてのファイル](https://github.com/KokunoYumeto/emmy-noether-ja/releases/tag/noether-ja-2026-11-15-r2)
+[**基礎本文の PDF を読む（422頁）**](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf) · [校訂本文の PDF（427頁）](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf) · [すべてのファイル](https://github.com/KokunoYumeto/emmy-noether-ja/releases/tag/noether-ja-2026-11-15-r2)
+
+[校訂本文の作業用 LaTeX (ZIP)](working-texts/noether-ja.zip) · [各版の相違点](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+公開 PDF では論文 40・41 の一部が省略されています。作業用の二つの原稿には、この二編の新たな訳文と、論文 13・30・32・35・42 の異なる読みが含まれます。論文 20 の PDF では数式中の Γ が一部表示されません。
 
 ## How this was made: AI's failure modes, and what we do about them
 
-Everything here was produced by AI. The translation was made in a first pass mostly by GPT-5.6 Sol (OpenAI Codex,
-reasoning effort ultra) (July and August 2026). Its formulas were then brought into line with the German text, which Claude Opus 5.5 at
-effort max compared page by page with Noether's printed originals (785 page checks, 26 October 2026), in automatic and
-hand rounds by Claude Opus 5.5 at effort max (26-27 October; 2,570 lines in the last hand round), against the known
-failures of AI translation of mathematics: renamed letters, formulas changed or dropped, statements narrowed, passages
-reworked or garbled, sentences and displays dropped, broken layout. Every change passes a release filter, and every PDF
-is checked for lines running into the margin (Claude Opus 5.5 at effort high, 15 November). No person has reviewed the
-translation. What was done in each round, the measured figures and what is still open:
-[How this was made](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them).
+The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
+
+The translation and typesetting are AI-produced. The German printing is the reference for notation, formulas and footnotes. The translation has no comprehensive human review. See the [editorial account](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them) and the [paper-by-paper qualifications](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
 ## 制作方法
 
@@ -47,4 +45,4 @@ translation. What was done in each round, the measured figures and what is still
 
 ## 権利
 
-エミー・ネーターは1935年に没したため、その著作は欧州連合および保護期間が著作者の死後70年で終わるすべての国・地域でパブリックドメインにある。米国では、1931年以降に初めて公表された論文は公表後95年まで保護される（1931年の論文は2027年1月1日に自由になる）。AIが作成した翻訳・修正・組版について発行者が権利を有する範囲で、その権利は[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)によりパブリックドメインに供される。M. Deuringが記録した講義、H. Kapfererの論文、および明記された共著者の寄与はこの表示の対象外であり、その権利は著作者またはその相続人に留まる。
+エミー・ネーターの単著のうち生前に公刊された著作は、EU の一般的な保護期間を満了しています。米国では 1930 年までの刊行物はパブリックドメインです。その後の刊行物は保護期間が 95 年となる場合があり、個別の確認が必要です。AIが作成した翻訳・修正・組版について発行者が権利を有する範囲で、その権利は[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)によりパブリックドメインに供される。M. Deuringが記録した講義、H. Kapfererの論文、および明記された共著者の寄与はこの表示の対象外であり、その権利は著作者またはその相続人に留まる。
