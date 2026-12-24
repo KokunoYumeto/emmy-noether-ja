@@ -2,6 +2,8 @@
 
 エミー・ネーター（Emmy Noether, 1882–1935）の数学著作集の日本語訳です。論文1–43、M. Deuring が筆録した1929/30年冬学期の講義「超複素量の代数」、H. Kapferer の論文と E. Noether との共著による補遺、文献目録、ならびに短報・書評・Noether が関与した書籍の一覧を収録します。不変式、イデアル、体、代数および表現論を扱います。PDF と編集可能な LaTeX で提供します。
 
+**33編の論文の新しい本文（2026年12月22日）。** 論文1–16、18–31、33、35、36は、ドイツ語原文と照らし合わせて全文を読み直し、訂正しました（Claude Opus 5.6、effort extra high）。[日本語訳を読む](https://openmaths.org/editions/emmy-noether/2026-12-22/noether-selected-papers-1907-1930.pdf#page=2694)（[ドイツ語原文と十の翻訳を収めた版](https://openmaths.org/editions/emmy-noether/2026-12-22/)。日本語の用語集と記号の手引き付き。[LaTeX とその他のファイル](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)）。その他の論文、講義、文献目録は全集版にあります。
+
 [**基礎本文の PDF を読む（422頁）**](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf) · [校訂本文の PDF（427頁）](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf) · [すべてのファイル](https://github.com/KokunoYumeto/emmy-noether-ja/releases/tag/noether-ja-2026-11-15-r2)
 
 [校訂本文の作業用 LaTeX (ZIP)](working-texts/noether-ja.zip) · [各版の相違点](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
